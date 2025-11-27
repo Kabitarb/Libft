@@ -6,7 +6,7 @@
 #    By: krajbans <krajbans@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/11/23 18:04:26 by krajbans          #+#    #+#              #
-#    Updated: 2025/11/23 22:40:33 by krajbans         ###   ########.fr        #
+#    Updated: 2025/11/26 19:02:13 by krajbans         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -31,9 +31,9 @@ all: $(NAME)
 $(NAME): $(OBJ)
 	$(AR) $(NAME) $(OBJ)
 	
-%.o:%.c
+.o.c: 
 	$(CC) $(CFLAGS) -c $< -o $@
-	
+
 clean:
 	rm -f $(OBJ)
 	

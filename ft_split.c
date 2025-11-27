@@ -6,13 +6,13 @@
 /*   By: krajbans <krajbans@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/19 16:07:54 by krajbans          #+#    #+#             */
-/*   Updated: 2025/11/23 17:17:44 by krajbans         ###   ########.fr       */
+/*   Updated: 2025/11/26 19:10:48 by krajbans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	token(char const *s, char c) // token length
+size_t	token(char const *s, char c)
 {
 	int		i;
 	int		check;
@@ -37,7 +37,7 @@ size_t	token(char const *s, char c) // token length
 	return (count);
 }
 
-size_t	word_len(char const *s, size_t i, char c) // length of string
+size_t	word_len(char const *s, size_t i, char c)
 {
 	size_t	count;
 	size_t	j;
@@ -100,7 +100,6 @@ char	**substring(char const *s, char c, char **ptr, size_t len)
 }
 
 char	**ft_split(char const *s, char c)
-// allocate the memory for each substring
 {
 	char	**ptr;
 	size_t	len;
